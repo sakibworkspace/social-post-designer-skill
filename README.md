@@ -5,7 +5,14 @@ the two places designers actually lose time: **ideas/concepts** first,
 **layout/visual style** second.
 
 Instead of one take-it-or-leave-it design, the skill gives you **3
-genuinely distinct concepts**, waits for your choice, then delivers
+genuinely distinct concepts** — each a **scroll-stopping visual
+metaphor**: a story scene that tells the whole message in one image
+(a businessman trapped in a cage of his marketing problems, a man
+riding a giant snail because "growth crawls"), with a big, bold,
+few-word headline readable at thumbnail size. Faint icons behind
+text, blueprint/infographic posters and text-heavy layouts are
+rejected by the skill itself before you ever see them. It waits for
+your choice, then delivers
 **both versions** of the chosen design — a **direct rendered design**
 you can see immediately (no code) **and** an **HTML preview layout**
 for editing — plus a **text-free AI image prompt** that works in
@@ -21,17 +28,21 @@ AI image tools break Bengali text (and most lettering). So the skill
 keeps generated images completely text-free, with clean blank space
 reserved for the headline. Headline, offer and logo are placed in the
 layout (direct design and HTML preview) — where text stays correct,
-editable, and easy to revise when the client changes their mind. The logo area stays blank
-and marked: the skill never draws a fake logo.
+editable, and easy to revise when the client changes their mind. The skill never draws a
+fake logo, and unsupplied elements never appear as placeholder boxes
+in the finished design.
 
 ## How it works
 
 1. **Brief** — brand, business type, objective, platform. Missing
    essentials are asked for; assumptions are stated, never hidden.
    A weak brief gets honest pushback before any designing.
-2. **3 concepts** — different ideas, not colour swaps. Each with its
-   layout, colours, type mood, honest strengths and weaknesses.
-   Then it stops and waits for your pick.
+2. **3 concepts** — different visual metaphors, not colour swaps.
+   Each with its metaphor scene, exact headline wording, layout
+   hierarchy, colours, type mood, why it stops the scroll, and honest
+   weaknesses. Weak concepts (generic icons, no story, text-heavy)
+   are self-rejected and reworked. Then it stops and waits for
+   your pick.
 3. **Build both versions** — first the direct rendered design (see
    it, no code), then the same design as an HTML preview at the exact
    platform size (edit it), then hex colour codes, font names, and
@@ -89,8 +100,10 @@ evals/evals.md                    test prompts + scoring rubric
   layout proof; neither is a print-ready file. Final
   production (placing the real logo, exporting) is done in your design
   tool of choice.
-- It will not invent your client's prices or offers — if you don't
-  supply them, that area stays blank and it asks.
+- It will not invent your client's prices or offers — unsupplied
+  elements are omitted from the finished design (no "[logo here]"
+  placeholder boxes) and noted below it; marked blank areas live only
+  in the editable HTML version.
 - Out of scope: logos, brand identity, caption-only writing, print,
   video editing.
 

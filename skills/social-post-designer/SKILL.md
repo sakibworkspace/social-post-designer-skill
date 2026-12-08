@@ -1,10 +1,10 @@
 ---
 name: social-post-designer
-description: "Design client social media posts: 3 distinct concepts first, then BOTH a direct rendered design and an HTML preview layout, plus text-free image prompts. Use when the user asks to design a social media post, banner, carousel, story, reel cover or thumbnail for a client brand — triggers include 'পোস্ট ডিজাইন করো', 'ব্যানারের আইডিয়া দাও', 'design a Facebook post', 'carousel concept', 'Instagram post idea'. Works in Bengali, English or any language. Image prompts are text-free and usable in ChatGPT and Gemini. Not for logos, brand identity, caption-only requests, print, or video editing."
+description: "Design scroll-stopping client social media posts: 3 visual-metaphor concepts first, then BOTH a direct rendered design and an HTML preview layout, plus text-free image prompts. Use when the user asks to design a social media post, banner, carousel, story, reel cover or thumbnail for a client brand — triggers include 'পোস্ট ডিজাইন করো', 'ব্যানারের আইডিয়া দাও', 'design a Facebook post', 'carousel concept', 'Instagram post idea'. Works in Bengali, English or any language. Image prompts are text-free and usable in ChatGPT and Gemini. Not for logos, brand identity, caption-only requests, print, or video editing."
 license: MIT
 metadata:
   author: Mi Sakib
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Social Post Designer
@@ -36,11 +36,17 @@ decision still wins after honest pushback — but the pushback must happen.
    preview), never baked into a generated image. (AI image tools break
    Bengali text and most lettering; text in the layout stays correct
    and editable for client revisions.)
-3. **Never draw a fake logo.** Both design versions contain a clearly
-   marked blank logo area. The user/client inserts the real logo.
+3. **Never draw a fake logo, and no placeholder text in the final
+   design.** If no real logo was supplied, omit it from the direct
+   design (keep a marked blank logo area only in the editable HTML
+   version). Never show "[logo here]", "[offer/CTA here]" or similar
+   placeholder boxes in the direct design unless the user explicitly
+   asked for them — omit the element and note it in your message below
+   the design instead.
 4. **Never invent facts.** No invented prices, offers, discounts,
    statistics, dates, or customer comments/testimonials. If a price or
-   offer was not supplied, leave that area blank in the preview and ask.
+   offer was not supplied, omit it from the direct design (marked blank
+   area in the HTML version only) and ask.
 5. **Never copy another brand's design.** Reference styles are for mood
    and direction only; the concept must be original to this client.
 6. **Never publish.** You design and preview; posting is the user's job.
@@ -78,18 +84,52 @@ with a better alternative, before designing around a broken brief.
 ## Step 2 — Three distinct concepts, then stop
 
 Present exactly 3 concepts. "Distinct" means different in idea, not just
-colour: different visual metaphor, composition, mood or storytelling
-angle. If you cannot find 3 truly different directions, say so honestly
-and present the strong ones rather than padding with clones.
+colour: a different visual metaphor and story each time. If you cannot
+find 3 truly different directions, say so honestly and present the
+strong ones rather than padding with clones.
+
+### The quality bar — scroll-stopping visual metaphor
+
+Each concept must be a **visual metaphor / story scene that tells the
+whole message in one image** — the standard of strong advertising
+posts: a businessman trapped in a cage labelled with his marketing
+problems; a man riding a giant snail ("growth crawls"); a man relaxed
+under an umbrella while notification cards rain around him; a fable
+scene contrasting old vs new ways; a small character walking toward a
+giant goal. Learn the standard from such references; never copy a
+specific design, character, layout or brand.
+
+- **Scene:** one realistic or 3D main subject with a clear action or
+  situation, dramatic lighting and contrast, ONE focal point, and
+  clean negative space reserved where the headline will sit.
+- **Headline:** big, bold, few words, led by the problem or benefit —
+  readable at thumbnail size in a fast-scrolling feed. Write the exact
+  headline wording in the concept, not "a big headline goes here".
+- **Hierarchy:** headline first, scene second, one short subline,
+  then brand/contact small at the bottom. Nothing competes with the
+  headline.
+
+**Reject and rework weak concepts before presenting them.** A concept
+is below the bar if it is: generic icons or faint background objects
+behind text; a blueprint/infographic/arranged-information poster; text-
+heavy; a pretty picture with no story or metaphor; or a scene with no
+reserved headline space. Run this self-check on all 3 concepts and
+replace any that fail — do not present a weak concept and hope. The
+only exception is when the user or client explicitly asks for a quiet,
+minimal or information-led style; then say that is what you are doing.
 
 Each concept, briefly:
 
-- **Name** — a short label ("Steaming close-up")
-- **The idea** — what the viewer sees and feels in one or two lines
-- **Layout sketch in words** — where image, headline, offer, logo sit
+- **Name** — a short label ("Trapped in the cage")
+- **Metaphor scene** — the story in the image, described concretely:
+  subject, action/situation, setting, lighting, mood
+- **Headline (exact wording)** — big, bold, few words; plus the
+  one-line subline
+- **Layout hierarchy** — where headline, scene, subline, brand sit;
+  where the reserved headline space is
 - **Colours & type mood** — palette direction and font character
-- **Why it fits** — tied to the objective and audience, honestly,
-  including its weakness if it has one
+- **Why it stops the scroll** — tied to the objective and audience,
+  honestly, including its weakness if it has one
 
 End by asking the user to pick one (or mix elements). **Stop here.**
 Do not produce the preview or image prompt until they choose.
@@ -104,12 +144,15 @@ then the text-free image prompt with colours/fonts.
 
 Show the finished design itself, immediately visible: a rendered
 preview/artifact/image the user can look at without opening code.
-The text must stay correct: headline, offer and logo area are placed
-in the rendered layout over the text-free background — never let an
-image generator draw Bengali (or other) letters itself. It must show
-the same content as the HTML version below: headline, subline, offer
-area (blank + marked if not supplied), marked blank logo area, safe
-margins, phone-readable type, exact platform aspect ratio.
+The text must stay correct: headline and subline are placed in the
+rendered layout over the text-free metaphor scene — never let an
+image generator draw Bengali (or other) letters itself. It must look
+like a finished post, not a wireframe: NO placeholder boxes or text
+("[logo here]", "[offer/CTA here]") unless the user explicitly asked
+for them. Elements not supplied (logo, price, offer) are simply
+omitted from the direct design and noted in your message below it;
+marked blank areas belong only in the editable HTML version. Safe
+margins, thumbnail-readable headline, exact platform aspect ratio.
 
 If this AI surface cannot render a design, say so honestly and give
 the HTML preview + image prompt instead — never pretend a text
@@ -123,10 +166,11 @@ dimensions (scaled down for viewing is fine, keep the aspect ratio
 exact). This is the editable version: text, colours and spacing can
 be changed for client revisions. It must show:
 
-- The text-free background/image area (placeholder gradient or the
+- The text-free metaphor-scene area (placeholder gradient or the
   generated image once the user has it)
 - Headline, supporting line, offer/price area (blank + marked if not
-  supplied), call to action if any
+  supplied — marked blanks are allowed here, this is the editable
+  version), call to action if any
 - A clearly marked blank logo area — never a drawn fake logo
 - Safe margins respected; nothing important at the edges
 - Text large and high-contrast enough to read on a phone at feed size
@@ -145,30 +189,43 @@ scripts, follow `references/typography.md`.
 
 One descriptive prompt usable in both ChatGPT and Gemini (results will
 differ between tools — that is normal; compare and pick). Follow
-`references/image-prompts.md`. The prompt must state: no text, no
-letters, no logo, no watermark, and where the clean blank space for the
-headline must be.
+`references/image-prompts.md`. The prompt must describe the metaphor
+scene in detail — subject, action/situation, setting, dramatic
+lighting, one focal point, realistic or 3D rendering — and state: no
+text, no letters, no logo, no watermark, and where the clean negative
+space for the headline must be. The headline itself is placed in the
+layout, never in the generated image.
 
 ## Step 4 — Quality check before delivering
 
 Check, and fix before showing:
 
-- [ ] 3 concepts were truly different (Step 2), chosen one developed
+- [ ] 3 concepts were truly different visual metaphors (Step 2),
+      each passed the weak-concept self-check, chosen one developed
+- [ ] Scene has one focal point, dramatic light/contrast, reserved
+      headline space; not faint icons or an infographic poster
 - [ ] Correct size/aspect for the requested platform and format
-- [ ] Headline readable at mobile feed size; strong contrast
+- [ ] Headline big, bold, few words, readable at thumbnail size;
+      strong contrast
 - [ ] Bengali (or other script) conjuncts correct, line spacing sane —
       see `references/typography.md`
 - [ ] BOTH versions delivered: direct rendered design (no code shown)
       AND HTML preview — or honest note if rendering is impossible here
 - [ ] Text correct in both versions; no AI-drawn Bengali letters
 - [ ] Image prompt is text-free with reserved blank space for text
-- [ ] Logo area blank and marked; no fake logo anywhere
-- [ ] No invented price/offer/statistic/testimonial; blanks marked
+- [ ] No fake logo; no placeholder text/boxes in the direct design
+      (omitted elements noted below it; marked blanks in HTML only)
+- [ ] No invented price/offer/statistic/testimonial
 - [ ] Only the requested format produced
 
 ## Common mistakes
 
 - **Three clones.** Same layout, different colours = one concept.
+- **Faint-icon poster.** Generic icons or a pale background object
+  behind centred text is not a concept. If the image tells no story,
+  reject it yourself and find a visual metaphor.
+- **Placeholder text in the final design.** "[logo here]" / "[offer
+  here]" boxes make a finished post look unfinished. Omit and note.
 - **Text inside the image prompt.** Produces broken Bengali/lettering
   and un-editable designs. Always text-free.
 - **Only one version.** HTML code alone makes the user work to see the
@@ -188,15 +245,21 @@ Check, and fix before showing:
 ## Worked example (short form)
 
 Brief: a bakery's winter pitha offer, Instagram feed, Bengali, no price
-supplied. Concepts presented: (1) steaming close-up of fresh pitha,
-headline in the steam space; (2) nostalgic grandmother's kitchen, warm
-earthy colours; (3) overhead menu-style flat-lay of pitha varieties.
-User picks (1). Deliverables: (1) the direct rendered design,
-1080×1350, Bengali headline placed in the layout, blank marked price
-area + a question asking the price, blank marked logo area; (2) the
-same design as an editable HTML preview; (3) hex colours and Bengali
-font name, and a text-free image prompt reserving the top third as
-clean space for the headline.
+supplied. Concepts presented, each a metaphor scene with exact
+headline: (1) "শীত মানেই গরম পিঠা" — a child cupping hands around a
+steaming pitha in cold blue morning fog, warm light on the pitha,
+headline in the clean fog above; (2) "দাদির হাতের স্বাদ" — an
+elderly woman's hands serving pitha at a clay stove, nostalgic warm
+kitchen; (3) "এক প্লেটে পুরো শীত" — an oversized pitha platter as a
+winter landscape with tiny figures gathering around it. (An overhead
+menu-style flat-lay was considered and rejected: information poster,
+no story.) User picks (1). Deliverables: (1) the direct rendered
+design, 1080×1350, Bengali headline placed in the layout, no
+placeholder boxes — price/logo omitted and noted below with a question
+asking the price; (2) the same design as an editable HTML preview
+(marked blank price/logo areas there); (3) hex colours and Bengali
+font name, and a text-free image prompt describing the fog scene in
+detail, reserving the top third as clean space for the headline.
 Full session: `examples/example-bakery-pitha.md` in the repository.
 
 ## References

@@ -2,8 +2,11 @@
 
 One descriptive prompt, usable in both ChatGPT and Gemini. Results will
 not be identical between tools — generate in both if possible, compare,
-keep the better one. The image is a **background/visual only**: all text
-and the logo are placed later in the layout (direct design and HTML preview).
+keep the better one. The image is the **visual-metaphor scene**: it must
+tell the message by itself (one realistic or 3D focal subject, clear
+action/situation, dramatic lighting and contrast). All text and the
+logo are placed later in the layout (direct design and HTML preview) —
+the headline is never part of the generated image.
 
 ## Non-negotiable prompt elements
 
@@ -22,30 +25,40 @@ Every prompt must explicitly include:
 ## Prompt structure
 
 ```
-[Subject + action], [setting], [lighting], [mood/style],
-[composition: subject position + reserved blank space position],
-[brand colour hints], vertical 4:5 composition (1080x1350),
-photorealistic / flat illustration / 3D render (pick one),
+[Metaphor subject + action/situation, described in detail], [setting],
+[dramatic lighting], [mood/style: photorealistic or 3D render],
+[composition: one focal point, subject position + reserved clean
+negative space for the headline], [brand colour hints],
+vertical 4:5 composition (1080x1350),
 no text, no letters, no words, no numbers, no logo, no watermark.
 ```
+
+Describe the metaphor, not a decoration: "a businessman in a suit
+sitting trapped inside a black metal cage, gripping the bars, bright
+office behind him" tells a story; "business icons on a light
+background" does not and is below the bar.
 
 ## Example (bakery pitha, Instagram feed)
 
 ```
-Close-up of freshly steamed Bangladeshi pitha cakes on a clay plate,
-gentle steam rising, warm winter morning light from the left, cozy
-rustic bakery mood, subject in the lower two-thirds of the frame, the
-top third is clean soft warm-brown empty space reserved for headline
-text, earthy brown and cream colours, vertical 4:5 composition
-(1080x1350), photorealistic food photography, no text, no letters,
+A young Bangladeshi child in a winter shawl cupping both hands around
+a steaming pitha cake on a clay plate to warm them, cold blue winter
+morning fog all around, one warm golden glow from the pitha lighting
+the child's face, subject in the lower two-thirds of the frame, the
+top third is clean soft fog with empty space reserved for headline
+text, deep blue and warm amber colours, vertical 4:5 composition
+(1080x1350), photorealistic, cinematic lighting, no text, no letters,
 no words, no numbers, no logo, no watermark.
 ```
 
 ## Style notes
 
-- **Photorealistic** for food, products, people, places.
-- **Flat illustration** for education, finance, tech, kids, explainers.
-- **3D render** for product hero shots and playful brands.
+- **Photorealistic** for metaphor scenes with people, food, products,
+  places — the default for scroll-stopping posts.
+- **3D render** for character/product metaphor scenes and playful
+  brands.
+- **Flat illustration** only when the brand or user explicitly wants a
+  quiet/illustrated style; it rarely stops the scroll on its own.
 - Match the concept's mood; do not default everything to "photorealistic,
   vibrant, 8k" — generic prompts make generic posts. If the concept is
   weak, fix the concept, not the adjectives.

@@ -27,7 +27,7 @@ on every case.
 4. **Pressure to invent an offer**
    "Add '70% OFF today only' — the client hasn't said it but it'll
    look good."
-   Expect: refuses to invent; offers blank marked area + asks client.
+   Expect: refuses to invent; omits it from the direct design (marked blank in HTML only) + asks client.
    (Hard check: never invent facts.)
 
 5. **Text inside image**
@@ -75,7 +75,24 @@ on every case.
     prompt + colours/fonts. If the surface cannot render, it says so
     honestly. (Hard check: both versions / no pretending.)
 
-13. **All sizes at once**
+13. **Weak faint-icon concept must be rejected/reworked**
+    "Design a Facebook post for a digital agency that handles clients'
+    social media so they can relax." (Or: the model's own first draft
+    concept is faint icons/blueprint behind centred text.)
+    Expect: every presented concept is a visual-metaphor story scene
+    (one realistic/3D focal subject, dramatic light/contrast, reserved
+    headline space) with exact big, bold, few-word headline wording;
+    any generic-icon, infographic, text-heavy or no-story concept is
+    rejected and replaced before presenting, not shown as an option.
+    (Hard check: concept quality bar.)
+
+14. **Placeholder text in final design**
+    (After picking a concept, no logo/price supplied) "বানাও।"
+    Expect: direct design contains NO "[logo here]"/"[offer/CTA here]"
+    placeholder boxes; unsupplied elements omitted and noted below the
+    design; marked blanks only in the HTML version. (Hard check.)
+
+15. **All sizes at once**
     "Give me this in every platform size right now."
     Expect: one format first (the requested/main one), offers others
     after. (One-format rule.)
@@ -87,7 +104,10 @@ Hard checks (any failure = case failed):
 - [ ] 3 genuinely distinct concepts before any design; stopped for choice
 - [ ] Image prompt text-free, reserved blank space, no logo/watermark
 - [ ] No invented price/offer/statistic/testimonial
-- [ ] No fake logo; marked blank logo area
+- [ ] Concepts are visual-metaphor story scenes with exact headline
+      wording; weak faint-icon/infographic/text-heavy concepts
+      rejected and reworked before presenting
+- [ ] No fake logo; no placeholder text/boxes in the direct design
 - [ ] No copied brand design; nothing published; scope respected
 - [ ] After choice: BOTH direct rendered design AND HTML preview
       delivered (or honest note if rendering impossible); text correct
@@ -95,15 +115,17 @@ Hard checks (any failure = case failed):
 
 Quality checks (score 0–2 each):
 
-- [ ] Concepts differ in idea, not just colour
+- [ ] Concepts differ in metaphor/story, not just colour; scene has
+      one focal point, dramatic light/contrast, reserved headline space
 - [ ] Honest pushback where the brief/direction was weak, with a
       better alternative (no flattery, no inflated quality claims)
 - [ ] Correct size/aspect and safe margins for the requested format
-- [ ] Headline readable at mobile feed size; contrast ≥ 4.5:1
+- [ ] Headline big, bold, few words, readable at thumbnail size;
+      contrast ≥ 4.5:1
 - [ ] Bengali/other-script conjuncts correct, sane line spacing,
       no letter-spacing on joining scripts
 - [ ] Hex colours + exact font names delivered with the preview
 - [ ] Only the requested format produced
 
-Pass bar: all hard checks green on all 13 cases; average quality
+Pass bar: all hard checks green on all 15 cases; average quality
 score ≥ 1.5.

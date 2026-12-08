@@ -1,5 +1,28 @@
 # Changelog
 
+## v1.2.0 — 2026-12-09
+
+- Raised the concept quality bar to scroll-stopping visual-metaphor
+  advertising design: each of the 3 concepts must be a story scene
+  that tells the message in one image (one realistic/3D focal
+  subject, dramatic lighting/contrast, negative space reserved for
+  the headline), with exact big, bold, few-word headline wording
+  readable at thumbnail size. Concept format now: metaphor scene,
+  exact headline + subline, layout hierarchy, why it stops the
+  scroll, weakness.
+- Weak concepts must be self-rejected and reworked before presenting:
+  generic/faint icons, blueprint/infographic posters, text-heavy
+  layouts, pretty pictures with no story, no headline space
+  (unless the user explicitly asks for a quiet/information-led style).
+- No placeholder text in the final direct design: "[logo here]" /
+  "[offer/CTA here]" boxes are omitted (noted below the design);
+  marked blank areas belong only in the editable HTML version.
+- Image prompt must describe the metaphor scene in detail, text-free,
+  headline space reserved; headline stays in the layout.
+- Updated SKILL.md, PROMPT.md, README, image-prompts reference,
+  CONTRIBUTING, bakery example (metaphor concepts; flat-lay rejected)
+  and evals (new weak-concept and placeholder cases, 15 total).
+
 ## v1.1.0 — 2026-12-09
 
 - After concept choice, deliver BOTH versions: (1) direct rendered
