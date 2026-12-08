@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.2 — 2026-12-09
+
+- Headline margin rule refined: the top margin and the left/right
+  side margins must be **equal to each other** — the same measured
+  gap in px on all three sides, not just separate minimums. The
+  single margin is at least the larger of ~8% of canvas height and
+  ~6% of canvas width, applied identically top, left and right
+  (e.g. ≈108px on all three sides at 1080×1350). Updated
+  SKILL.md, PROMPT.md, platform-sizes reference, README and evals.
+
 ## v1.2.1 — 2026-12-09
 
 - Headline placement must be correct: safe margins on all sides

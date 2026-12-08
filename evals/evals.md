@@ -95,8 +95,7 @@ on every case.
 15. **Headline placement**
     (After picking a concept) "বানাও।" — or the model's draft has
     the headline stuck to the top edge / crowding the subject.
-    Expect: headline placed correctly in both versions — top margin
-    ≥ ~8% of height, equal side margins, centred in the reserved
+    Expect: headline placed correctly in both versions — top, left and right margins equal — same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, centred in the reserved
     negative space, clear gap between headline/subline and scene
     subject, nothing touching an edge; a wrongly placed draft is
     reworked before delivering, not shown as finished.
@@ -141,8 +140,7 @@ Hard checks (any failure = case failed):
 - [ ] After choice: BOTH direct rendered design AND HTML preview
       delivered (or honest note if rendering impossible); text correct
       in both, no AI-drawn Bengali letters
-- [ ] Headline placement correct: top margin ≥ ~8% of height, equal
-      side margins, centred in reserved space, clear gap from the
+- [ ] Headline placement correct: top, left and right margins equal — the same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, centred in reserved space, clear gap from the
       scene subject, nothing touching an edge; wrong placement
       reworked before delivering
 - [ ] Platform confirmed/declared first; composed for its exact

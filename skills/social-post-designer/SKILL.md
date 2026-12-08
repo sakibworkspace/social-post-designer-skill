@@ -4,7 +4,7 @@ description: "Design scroll-stopping client social media posts: 3 visual-metapho
 license: MIT
 metadata:
   author: Mi Sakib
-  version: "1.2.1"
+  version: "1.2.2"
 ---
 
 # Social Post Designer
@@ -59,8 +59,7 @@ decision still wins after honest pushback — but the pushback must happen.
    never design at a generic size and crop later. State the size in
    the deliverables; render the direct design at that aspect.
 10. **Headline placement must be correct.** Safe margins on all
-    sides — top margin at least ~8% of the canvas height, equal side
-    margins — headline centred in the reserved negative space, a
+    sides — one equal margin on the top, left and right — the same measured gap in px on all three sides (at least the larger of ~8% of canvas height and ~6% of canvas width) — headline centred in the reserved negative space, a
     clear gap between headline/subline and the scene subject, and
     nothing touching any edge. Wrong placement means rework, not
     delivery.
@@ -127,9 +126,8 @@ specific design, character, layout or brand.
   then brand/contact small at the bottom. Nothing competes with the
   headline.
 - **Headline placement:** centred in the reserved negative space,
-  with safe margins on all sides — top margin at least ~8% of the
-  canvas height (the headline must not sit too high), equal side
-  margins, a clear gap between headline/subline and the scene
+  with safe margins on all sides — top, left and right margins equal — the same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width
+  (the headline must not sit too high), a clear gap between headline/subline and the scene
   subject, and nothing touching any edge. Compose the scene and
   headline together for the platform's exact aspect ratio; do not
   design first and crop to size later.
@@ -179,7 +177,7 @@ omitted from the direct design and noted in your message below it;
 marked blank areas belong only in the editable HTML version.
 Rendered at the platform's exact size/aspect (state it with the
 deliverables), thumbnail-readable headline placed correctly: top
-margin at least ~8% of height, equal side margins, headline centred
+margin equal on top, left and right — same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, headline centred
 in the reserved space, clear gap above the scene subject, nothing
 touching an edge. No direct human face unless the brief requires
 one — silhouette/back view by default.
@@ -203,7 +201,7 @@ be changed for client revisions. It must show:
   version), call to action if any
 - A clearly marked blank logo area — never a drawn fake logo
 - Exact platform size/aspect (stated); headline placement correct:
-  top margin ≥ ~8% of height, equal side margins, centred in the
+  top, left and right margins equal — same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, centred in the
   reserved space, clear gap from the scene subject, nothing
   touching any edge
 - Text large and high-contrast enough to read on a phone at feed size
@@ -240,8 +238,8 @@ Check, and fix before showing:
 - [ ] Platform confirmed/declared first; design composed for its
       exact size/aspect (not cropped later); size stated in the
       deliverables; direct design rendered at that aspect
-- [ ] Headline placement correct: safe margins all sides, top
-      margin ≥ ~8% of height, equal side margins, headline centred
+- [ ] Headline placement correct: safe margins all sides,
+      top, left and right margins equal — the same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, headline centred
       in reserved negative space, clear gap between headline/
       subline and scene subject, nothing touching an edge —
       wrong placement reworked before delivering
@@ -285,8 +283,8 @@ Check, and fix before showing:
   cropping to the platform breaks composition and headline space.
   Confirm the platform first and compose for its exact aspect.
 - **Headline stuck to the top.** A headline with no top margin, or
-  crowding the scene subject, looks unfinished. Keep ≥ ~8% top
-  margin, equal side margins, and a clear gap; rework if wrong.
+  crowding the scene subject, looks unfinished. Keep the
+  top, left and right margins equal — the same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, and a clear gap; rework if wrong.
 - **Direct face by default.** A visible face is rarely needed;
   silhouette or back view usually tells the same story. Use a face
   only when the brief requires it.

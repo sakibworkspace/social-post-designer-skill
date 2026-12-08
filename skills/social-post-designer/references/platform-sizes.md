@@ -30,12 +30,17 @@ preview) even when scaled down for viewing.
 Headline placement must be correct — wrong placement means rework,
 not delivery:
 
-- **Top margin at least ~8% of the canvas height** above the
-  headline (≈108px on a 1350px-tall canvas). The headline must not
-  sit too high or touch the top edge.
-- **Equal side margins**, at least **6% of the width** each
-  (≈64px on a 1080px-wide canvas); keep offer and logo inside the
-  same margins.
+- **One equal margin on the top, left and right:** the gap above
+  the headline and the gaps to its left and right must be the
+  **same measured distance in px** on all three sides — not three
+  different minimums. Set that single margin to at least the
+  larger of ~8% of the canvas height and ~6% of the canvas width,
+  then use the identical px value on all three sides (e.g.
+  Facebook/Instagram feed 1080×1350: margin ≈108px top, left and
+  right; square 1080×1080: ≈86px on all three; LinkedIn
+  1200×1200: ≈96px on all three; YouTube thumbnail 1280×720:
+  ≈77px on all three). The headline must not sit too high or
+  touch any edge; keep offer and logo inside the same margin.
 - Headline **centred in the reserved negative space** (or aligned to
   a deliberate grid — never accidentally off-centre).
 - **Clear gap** between headline/subline and the scene subject:

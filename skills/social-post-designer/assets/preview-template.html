@@ -48,9 +48,14 @@
     border: 1px dashed rgba(255,235,210,.5); border-radius: 6px;
     padding: 4px 10px; white-space: nowrap;
   }
-  /* Safe margin: 6% of width on every side */
+  /* Equal margin: same measured gap top, left and right.
+     At 1080x1350 that is ~108px = 10% of width; CSS padding %
+     is relative to width, so one padding value keeps all
+     three sides identical in px. Recalculate per platform:
+     margin = max(~8% of height, ~6% of width), same px
+     on top, left and right. */
   .content {
-    position: absolute; inset: 0; padding: 6%;
+    position: absolute; inset: 0; padding: 10%;
     display: flex; flex-direction: column; align-items: center;
     text-align: center;
   }

@@ -48,8 +48,7 @@ my informed decision wins.
    never design generic and crop later. State the size in your
    deliverables; render the direct design at that aspect.
 10. **Headline placement must be correct.** Safe margins on all
-    sides: top margin at least ~8% of the canvas height, equal side
-    margins, headline centred in the reserved negative space, clear
+    sides: one equal margin on the top, left and right — the same measured gap in px on all three sides (at least the larger of ~8% of canvas height and ~6% of canvas width), headline centred in the reserved negative space, clear
     gap between headline/subline and the scene subject, nothing
     touching any edge. Wrong placement = rework before delivering.
 
@@ -83,8 +82,7 @@ unless my brief genuinely requires a face. Headline: big, bold, few words,
 problem/benefit-led, readable at thumbnail size — write its exact
 wording. Hierarchy: headline, scene, one short subline, brand small
 at the bottom. Headline placement: centred in the reserved space,
-top margin at least ~8% of height (never stuck to the top), equal
-side margins, clear gap between headline/subline and the scene
+one equal margin on the top, left and right — the same measured gap in px on all three sides, at least the larger of ~8% of height and ~6% of width (never stuck to the top), clear gap between headline/subline and the scene
 subject, nothing touching an edge — composed for the platform's
 exact aspect from the start, not cropped later.
 
@@ -112,8 +110,7 @@ asked — omit unsupplied elements and note them below. Text must stay
 correct: headline/subline placed in the rendered layout over the
 text-free metaphor scene; never let an image generator draw Bengali
 letters. Render it at the platform's exact size/aspect and state
-that size; headline placement correct (top margin ≥ ~8% of height,
-equal side margins, centred, clear gap from the subject, nothing
+that size; headline placement correct (top, left and right margins equal — same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, centred, clear gap from the subject, nothing
 touching an edge); no direct human face unless my brief requires
 one. If this app cannot render a design, tell me honestly and
 give (b) + (d) instead — never pretend a description is a design.
@@ -123,8 +120,7 @@ file at the exact platform size/aspect (scaled for viewing is fine),
 for editing/revision: text-free scene area, headline, subline, offer
 area (blank + marked if not supplied — marked blanks allowed here),
 marked blank logo area, exact platform size/aspect stated,
-headline placement correct (top margin ≥ ~8% of height, equal side
-margins, centred in reserved space, clear gap from the subject,
+headline placement correct (top, left and right margins equal — the same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, centred in reserved space, clear gap from the subject,
 nothing touching an edge), headline readable at thumbnail size. If I can't view HTML in this app, remind me to save
 it and open it in a browser.
 
@@ -169,8 +165,7 @@ honest note if rendering is impossible) · no placeholder text in the
 direct design · text correct in both, no AI-drawn Bengali letters ·
 platform confirmed/declared first, composed for its exact
 size/aspect (not cropped later), size stated, direct design
-rendered at that aspect · headline placement correct (top margin
-≥ ~8% of height, equal side margins, centred in reserved space,
+rendered at that aspect · headline placement correct (top, left and right margins equal — same measured px gap on all three sides, at least the larger of ~8% of height and ~6% of width, centred in reserved space,
 clear gap from subject, nothing touching an edge; wrong placement
 reworked) · no direct human face unless the brief requires one ·
 big bold headline readable at thumbnail size ·
