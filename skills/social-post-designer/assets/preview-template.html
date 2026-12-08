@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Post Preview — 1080×1350 (4:5)</title>
+<!--
+  Social Post Designer — preview template.
+  Standalone: open in any browser. Google Fonts need internet;
+  without it, device fonts are used.
+  How to use:
+  1. Set the canvas size for the platform (default 1080x1350, shown scaled).
+  2. Replace the background placeholder with the generated TEXT-FREE image
+     (set it as .bg background-image), or keep a colour/pattern background.
+  3. Replace headline / subline / offer text. Leave the offer blank and
+     marked if no price/offer was supplied — never invent one.
+  4. Replace the marked logo area with the client's real logo image.
+     Never draw a fake logo.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Baloo+Da+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hind Siliguri", "Noto Sans Bengali", sans-serif;
+    background: #222; display: flex; flex-direction: column;
+    align-items: center; padding: 24px; gap: 16px;
+  }
+  /* Canvas: exact platform aspect. Change width/height per platform,
+     e.g. 1080x1080 square, 1080x1920 story, 1280x720 thumbnail. */
+  .canvas {
+    position: relative; width: min(540px, 94vw); aspect-ratio: 1080 / 1350;
+    overflow: hidden; border-radius: 8px; background: #3b2416;
+    box-shadow: 0 12px 40px rgba(0,0,0,.5);
+  }
+  /* Text-free background image area. Replace the gradient with the
+     generated image: background-image: url('your-image.jpg'); */
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse at 50% 78%, rgba(255,196,120,.55), transparent 55%),
+      linear-gradient(180deg, #4a2c18 0%, #6b3f20 55%, #2e1a0e 100%);
+    background-size: cover; background-position: center;
+  }
+  .bg-note {
+    position: absolute; left: 50%; bottom: 9%; transform: translateX(-50%);
+    color: rgba(255,235,210,.75); font-size: clamp(11px, 2.6vw, 14px);
+    border: 1px dashed rgba(255,235,210,.5); border-radius: 6px;
+    padding: 4px 10px; white-space: nowrap;
+  }
+  /* Safe margin: 6% of width on every side */
+  .content {
+    position: absolute; inset: 0; padding: 6%;
+    display: flex; flex-direction: column; align-items: center;
+    text-align: center;
+  }
+  .logo-area {
+    align-self: flex-end; width: 22%; aspect-ratio: 1;
+    border: 2px dashed rgba(255,255,255,.8); border-radius: 10px;
+    color: #fff; display: flex; align-items: center; justify-content: center;
+    font-size: clamp(10px, 2.4vw, 13px); line-height: 1.3; padding: 4px;
+    background: rgba(0,0,0,.25);
+  }
+  .headline {
+    margin-top: 4%; color: #fff8ee;
+    font-family: "Baloo Da 2", "Hind Siliguri", sans-serif;
+    font-weight: 800; font-size: clamp(30px, 8.4vw, 52px);
+    line-height: 1.35; text-shadow: 0 2px 14px rgba(0,0,0,.45);
+  }
+  .subline {
+    margin-top: 3%; color: #ffe3c2;
+    font-size: clamp(15px, 3.8vw, 21px); line-height: 1.6;
+  }
+  .offer {
+    margin-top: auto; background: #e8871e; color: #fff;
+    font-weight: 700; font-size: clamp(16px, 4.2vw, 24px);
+    padding: .45em 1.1em; border-radius: 999px; line-height: 1.4;
+  }
+  .offer.blank { background: rgba(0,0,0,.35); border: 2px dashed #ffb35c; color: #ffd9a8; }
+  .notes { color: #ccc; max-width: 540px; font-size: 14px; line-height: 1.7; }
+  .notes b { color: #fff; }
+</style>
+</head>
+<body>
+
+  <div class="canvas" role="img" aria-label="Post preview">
+    <div class="bg"></div>
+    <div class="bg-note">এখানে text-free ছবি বসবে</div>
+    <div class="content">
+      <div class="logo-area">LOGO<br>এখানে বসবে</div>
+      <h1 class="headline">শীতের সকালে<br>গরম গরম পিঠা</h1>
+      <p class="subline">প্রতিদিন সকাল ৭টা থেকে — তাজা, ঘরোয়া স্বাদে</p>
+      <!-- No price supplied: keep blank and marked, ask the client. -->
+      <div class="offer blank">দাম / অফার — জানা নেই, জিজ্ঞেস করুন</div>
+    </div>
+  </div>
+
+  <p class="notes">
+    <b>Size:</b> 1080×1350 (Instagram/Facebook feed 4:5) ·
+    <b>Colours:</b> background #4A2C18 → #2E1A0E, headline #FFF8EE,
+    accent #E8871E · <b>Fonts:</b> Baloo Da 2 (headline),
+    Hind Siliguri (body).<br>
+    Background image must be text-free with clean space at the top for
+    the headline. Replace the dashed logo area with the real logo.
+  </p>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+# Social Post Designer
+
+An AI skill for designing **client social media posts** — built around
+the two places designers actually lose time: **ideas/concepts** first,
+**layout/visual style** second.
+
+Instead of one take-it-or-leave-it design, the skill gives you **3
+genuinely distinct concepts**, waits for your choice, then delivers an
+**HTML preview layout** plus a **text-free AI image prompt** that works
+in ChatGPT and Gemini.
+
+Works in **Bengali, English, or any language**, on **Claude, ChatGPT
+and Gemini**. All platforms: Facebook, Instagram, Story/Reel covers,
+LinkedIn, YouTube thumbnails, carousels — one format per request.
+
+## Why text-free images?
+
+AI image tools break Bengali text (and most lettering). So the skill
+keeps generated images completely text-free, with clean blank space
+reserved for the headline. Headline, offer and logo are placed in the
+HTML preview layout — where text stays correct, editable, and easy to
+revise when the client changes their mind. The logo area stays blank
+and marked: the skill never draws a fake logo.
+
+## How it works
+
+1. **Brief** — brand, business type, objective, platform. Missing
+   essentials are asked for; assumptions are stated, never hidden.
+   A weak brief gets honest pushback before any designing.
+2. **3 concepts** — different ideas, not colour swaps. Each with its
+   layout, colours, type mood, honest strengths and weaknesses.
+   Then it stops and waits for your pick.
+3. **Build** — HTML preview at the exact platform size, hex colour
+   codes and font names, and one text-free image prompt for
+   ChatGPT/Gemini.
+
+Hard rules throughout: never invent prices/offers/statistics, never
+copy another brand's design, never publish for you, one format per
+request. And a core rule: **serve the purpose, not the user's
+feelings** — if a direction is weak, the skill says so and offers a
+better one instead of flattering you.
+
+## Install / use
+
+**Easiest — any AI chat:** copy [`PROMPT.md`](PROMPT.md) and paste it
+into ChatGPT, Gemini or Claude, then describe your post.
+
+**Skill installers:**
+
+```bash
+npx skills add sakibworkspace/social-post-designer-skill
+```
+
+**Manual:** copy the `skills/social-post-designer/` folder into your
+AI tool's skills directory.
+
+Then just ask, in any language:
+
+- "পোস্ট ডিজাইন করো — একটা বেকারির শীতের পিঠার অফার, Instagram feed"
+- "ব্যানারের আইডিয়া দাও"
+- "design a Facebook post for a coaching centre admission"
+- "carousel concept for a skincare brand"
+
+## What's inside
+
+```
+skills/social-post-designer/
+  SKILL.md                        main workflow, rules, quality check
+  references/platform-sizes.md    sizes, safe margins, carousel/thumbnail rules
+  references/typography.md        Bengali & other-script fonts, conjuncts
+  references/image-prompts.md     text-free prompt structure
+  assets/preview-template.html    standalone HTML preview base
+PROMPT.md                         paste-in version for any AI chat
+examples/                         worked sessions
+evals/evals.md                    test prompts + scoring rubric
+```
+
+## Honest limits
+
+- A skill teaches planning, layout and quality-checking; it cannot give
+  an AI new image-drawing ability. Final image quality depends on the
+  image tool you use, and ChatGPT/Gemini results will differ.
+- The HTML preview is a layout proof, not a print-ready file. Final
+  production (placing the real logo, exporting) is done in your design
+  tool of choice.
+- It will not invent your client's prices or offers — if you don't
+  supply them, that area stays blank and it asks.
+- Out of scope: logos, brand identity, caption-only writing, print,
+  video editing.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Made by **Mi Sakib**.
