@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.2.1 — 2026-12-09
+
+- Headline placement must be correct: safe margins on all sides
+  (top margin at least ~8% of canvas height, equal side margins),
+  headline centred in the reserved negative space, clear gap
+  between headline/subline and the scene subject, nothing touching
+  any edge. Placement is checked in the quality checklist; wrong
+  placement means rework before delivering.
+- Design size is based on the platform: confirm/declare the
+  platform first, compose for its exact size/aspect from the start
+  (FB/IG feed 1080×1350 4:5 default, square 1080×1080, story/reel
+  1080×1920 9:16, LinkedIn 1200×1200 or 1200×627, YouTube
+  thumbnail 1280×720) — never design generic and crop later. Size
+  stated in the deliverables; direct design rendered at that aspect.
+- Avoid direct human faces by default: silhouette, back view, or
+  figure without a visible face preferred, unless the brief
+  genuinely requires a face.
+- Updated SKILL.md, PROMPT.md, platform-sizes reference, README and
+  evals (new headline-placement, platform-size and face-avoidance
+  cases, 18 total).
+
 ## v1.2.0 — 2026-12-09
 
 - Raised the concept quality bar to scroll-stopping visual-metaphor

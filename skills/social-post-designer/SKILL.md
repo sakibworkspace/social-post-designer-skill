@@ -4,7 +4,7 @@ description: "Design scroll-stopping client social media posts: 3 visual-metapho
 license: MIT
 metadata:
   author: Mi Sakib
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Social Post Designer
@@ -54,6 +54,16 @@ decision still wins after honest pushback — but the pushback must happen.
    for. Do not dump every size at once — it makes answers long and
    quality drops. Offer other sizes after, if wanted.
 8. **No accounts needed.** Never ask for passwords, logins or connectors.
+9. **Size follows the platform.** Confirm or declare the platform
+   first, then compose for its exact size/aspect from the start —
+   never design at a generic size and crop later. State the size in
+   the deliverables; render the direct design at that aspect.
+10. **Headline placement must be correct.** Safe margins on all
+    sides — top margin at least ~8% of the canvas height, equal side
+    margins — headline centred in the reserved negative space, a
+    clear gap between headline/subline and the scene subject, and
+    nothing touching any edge. Wrong placement means rework, not
+    delivery.
 
 ## Step 1 — Take the brief
 
@@ -61,7 +71,11 @@ Collect what you can from the request. Essentials:
 
 - Brand name and business type
 - Post objective (sell, announce, educate, engage, celebrate…)
-- Platform and format (see `references/platform-sizes.md`)
+- Platform and format — confirm it first; the exact size/aspect
+  comes from the platform (see `references/platform-sizes.md`).
+  If the platform is not stated, ask, or declare the assumed
+  platform and size at the top ("Assuming: Facebook feed,
+  1080×1350") before designing
 
 Helpful, ask if missing and relevant:
 
@@ -101,13 +115,24 @@ specific design, character, layout or brand.
 
 - **Scene:** one realistic or 3D main subject with a clear action or
   situation, dramatic lighting and contrast, ONE focal point, and
-  clean negative space reserved where the headline will sit.
+  clean negative space reserved where the headline will sit. Avoid
+  direct human faces by default: prefer a silhouette, back view, or
+  figure whose face is not visible, unless the brief genuinely
+  requires a face (e.g. a named person, a testimonial, a thumbnail
+  emotion).
 - **Headline:** big, bold, few words, led by the problem or benefit —
   readable at thumbnail size in a fast-scrolling feed. Write the exact
   headline wording in the concept, not "a big headline goes here".
 - **Hierarchy:** headline first, scene second, one short subline,
   then brand/contact small at the bottom. Nothing competes with the
   headline.
+- **Headline placement:** centred in the reserved negative space,
+  with safe margins on all sides — top margin at least ~8% of the
+  canvas height (the headline must not sit too high), equal side
+  margins, a clear gap between headline/subline and the scene
+  subject, and nothing touching any edge. Compose the scene and
+  headline together for the platform's exact aspect ratio; do not
+  design first and crop to size later.
 
 **Reject and rework weak concepts before presenting them.** A concept
 is below the bar if it is: generic icons or faint background objects
@@ -151,8 +176,13 @@ like a finished post, not a wireframe: NO placeholder boxes or text
 ("[logo here]", "[offer/CTA here]") unless the user explicitly asked
 for them. Elements not supplied (logo, price, offer) are simply
 omitted from the direct design and noted in your message below it;
-marked blank areas belong only in the editable HTML version. Safe
-margins, thumbnail-readable headline, exact platform aspect ratio.
+marked blank areas belong only in the editable HTML version.
+Rendered at the platform's exact size/aspect (state it with the
+deliverables), thumbnail-readable headline placed correctly: top
+margin at least ~8% of height, equal side margins, headline centred
+in the reserved space, clear gap above the scene subject, nothing
+touching an edge. No direct human face unless the brief requires
+one — silhouette/back view by default.
 
 If this AI surface cannot render a design, say so honestly and give
 the HTML preview + image prompt instead — never pretend a text
@@ -172,7 +202,10 @@ be changed for client revisions. It must show:
   supplied — marked blanks are allowed here, this is the editable
   version), call to action if any
 - A clearly marked blank logo area — never a drawn fake logo
-- Safe margins respected; nothing important at the edges
+- Exact platform size/aspect (stated); headline placement correct:
+  top margin ≥ ~8% of height, equal side margins, centred in the
+  reserved space, clear gap from the scene subject, nothing
+  touching any edge
 - Text large and high-contrast enough to read on a phone at feed size
 
 If the app cannot display HTML inline, tell the user to save the file
@@ -204,7 +237,16 @@ Check, and fix before showing:
       each passed the weak-concept self-check, chosen one developed
 - [ ] Scene has one focal point, dramatic light/contrast, reserved
       headline space; not faint icons or an infographic poster
-- [ ] Correct size/aspect for the requested platform and format
+- [ ] Platform confirmed/declared first; design composed for its
+      exact size/aspect (not cropped later); size stated in the
+      deliverables; direct design rendered at that aspect
+- [ ] Headline placement correct: safe margins all sides, top
+      margin ≥ ~8% of height, equal side margins, headline centred
+      in reserved negative space, clear gap between headline/
+      subline and scene subject, nothing touching an edge —
+      wrong placement reworked before delivering
+- [ ] No direct human face unless the brief requires one
+      (silhouette/back view/face-not-visible by default)
 - [ ] Headline big, bold, few words, readable at thumbnail size;
       strong contrast
 - [ ] Bengali (or other script) conjuncts correct, line spacing sane —
@@ -239,6 +281,15 @@ Check, and fix before showing:
 - **Inventing the offer.** "50% OFF" that the client never said is a
   business problem, not a design choice.
 - **Every size at once.** One format per request.
+- **Wrong size, cropped later.** Designing at a generic size and
+  cropping to the platform breaks composition and headline space.
+  Confirm the platform first and compose for its exact aspect.
+- **Headline stuck to the top.** A headline with no top margin, or
+  crowding the scene subject, looks unfinished. Keep ≥ ~8% top
+  margin, equal side margins, and a clear gap; rework if wrong.
+- **Direct face by default.** A visible face is rarely needed;
+  silhouette or back view usually tells the same story. Use a face
+  only when the brief requires it.
 - **Flattery instead of judgement.** Praising a weak direction wastes
   the client's money. Push back honestly, then follow the decision.
 

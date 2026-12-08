@@ -50,6 +50,17 @@ in the finished design.
    cannot render a design, the skill says so honestly instead of
    pretending.
 
+Size always follows the platform: the platform is confirmed first
+and the design is composed for its exact size/aspect (Facebook/
+Instagram feed 1080×1350 by default, Story/Reel 1080×1920, LinkedIn
+1200×1200 or 1200×627, YouTube thumbnail 1280×720) — never designed
+generic and cropped later. Headline placement is checked, not hoped
+for: safe margins on all sides, top margin at least ~8% of height,
+equal side margins, headline centred in the reserved space with a
+clear gap from the scene subject, nothing touching an edge. Direct
+human faces are avoided by default — silhouette or back view —
+unless the brief requires a face.
+
 Hard rules throughout: never invent prices/offers/statistics, never
 copy another brand's design, never publish for you, one format per
 request. And a core rule: **serve the purpose, not the user's

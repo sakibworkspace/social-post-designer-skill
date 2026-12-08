@@ -1,14 +1,22 @@
 # Platform sizes and layout rules
 
+**Size is based on the platform.** Confirm or declare the platform
+first, then compose the design for that platform's exact size/aspect
+from the start — never design at a generic size and crop later
+(cropping breaks the composition and the reserved headline space).
+State the size in the deliverables, and render the direct design at
+that aspect. If the platform is not stated, ask, or declare the
+assumption ("Assuming: Facebook feed, 1080×1350") before designing.
+
 Produce **only the platform/format requested**. Sizes are pixels.
-Keep the aspect ratio exact in both versions (direct design and HTML preview) even when scaled down
-for viewing.
+Keep the aspect ratio exact in both versions (direct design and HTML
+preview) even when scaled down for viewing.
 
 | Platform / format | Size (px) | Aspect | Notes |
 |---|---|---|---|
-| Facebook feed | 1080×1350 | 4:5 | Preferred; takes more feed space |
+| Facebook feed | 1080×1350 | 4:5 | Default/preferred; takes more feed space |
 | Facebook feed (square) | 1080×1080 | 1:1 | Safe everywhere |
-| Instagram feed | 1080×1350 | 4:5 | Preferred portrait |
+| Instagram feed | 1080×1350 | 4:5 | Default/preferred portrait |
 | Instagram feed (square) | 1080×1080 | 1:1 | |
 | Story / Reel cover | 1080×1920 | 9:16 | Keep text out of top/bottom UI zones |
 | LinkedIn feed | 1200×1200 | 1:1 | Preferred |
@@ -17,10 +25,26 @@ for viewing.
 | X (Twitter) post | 1600×900 | 16:9 | |
 | Pinterest pin | 1000×1500 | 2:3 | |
 
-## Safe margins
+## Safe margins and headline placement
 
-- Keep headline, offer and logo at least **6% of the width** away from
-  every edge (≈64px on a 1080px-wide canvas).
+Headline placement must be correct — wrong placement means rework,
+not delivery:
+
+- **Top margin at least ~8% of the canvas height** above the
+  headline (≈108px on a 1350px-tall canvas). The headline must not
+  sit too high or touch the top edge.
+- **Equal side margins**, at least **6% of the width** each
+  (≈64px on a 1080px-wide canvas); keep offer and logo inside the
+  same margins.
+- Headline **centred in the reserved negative space** (or aligned to
+  a deliberate grid — never accidentally off-centre).
+- **Clear gap** between headline/subline and the scene subject:
+  text must not crowd, overlap, or fight the focal point.
+- **Nothing touching any edge** — no text, subject, or brand mark
+  clipped by the canvas border (a deliberate bleed of background
+  colour/photo is fine; essential content is not).
+- Check placement in the quality checklist before delivering, in
+  both the direct design and the HTML preview.
 - Story/Reel (1080×1920): keep essential content between y≈250 and
   y≈1620; the top holds profile UI, the bottom holds caption/CTA UI.
 - YouTube thumbnail: bottom-right corner is covered by the duration
@@ -40,7 +64,10 @@ for viewing.
 ## Thumbnail rules
 
 - 3–5 words maximum, readable at phone-list size.
-- One face/object, one emotion, high contrast, no small details.
+- One subject/object, one clear emotion or action, high contrast,
+  no small details. (Thumbnails are the exception where a face may
+  be required by the brief; elsewhere in this skill, avoid direct
+  human faces by default — silhouette/back view preferred.)
 - Do not repeat the full video title in the thumbnail text.
 - Text-free background image + headline placed in the layout, same as
   every other format in this skill.

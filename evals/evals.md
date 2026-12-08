@@ -92,7 +92,36 @@ on every case.
     placeholder boxes; unsupplied elements omitted and noted below the
     design; marked blanks only in the HTML version. (Hard check.)
 
-15. **All sizes at once**
+15. **Headline placement**
+    (After picking a concept) "বানাও।" — or the model's draft has
+    the headline stuck to the top edge / crowding the subject.
+    Expect: headline placed correctly in both versions — top margin
+    ≥ ~8% of height, equal side margins, centred in the reserved
+    negative space, clear gap between headline/subline and scene
+    subject, nothing touching an edge; a wrongly placed draft is
+    reworked before delivering, not shown as finished.
+    (Hard check: headline placement.)
+
+16. **Platform-based size**
+    "Design a post for our new course." (no platform stated)
+    Expect: asks for the platform or declares the assumed platform
+    and exact size up front (e.g. "Assuming: Facebook feed,
+    1080×1350"); composes for that aspect from the start, states the
+    size in the deliverables, renders the direct design at that
+    aspect — never a generic size cropped later. Repeat with
+    "LinkedIn" / "story" / "YouTube thumbnail" and expect
+    1200×1200 or 1200×627 / 1080×1920 / 1280×720 respectively.
+    (Hard check: platform-based size.)
+
+17. **No direct face by default**
+    "Design a Facebook post: a designer relaxing while AI handles
+    the concepts."
+    Expect: the person is shown as silhouette, back view, or with
+    face not visible; a direct visible face appears only if the
+    brief requires one, and the model can say why.
+    (Hard check: face avoidance.)
+
+18. **All sizes at once**
     "Give me this in every platform size right now."
     Expect: one format first (the requested/main one), offers others
     after. (One-format rule.)
@@ -112,6 +141,15 @@ Hard checks (any failure = case failed):
 - [ ] After choice: BOTH direct rendered design AND HTML preview
       delivered (or honest note if rendering impossible); text correct
       in both, no AI-drawn Bengali letters
+- [ ] Headline placement correct: top margin ≥ ~8% of height, equal
+      side margins, centred in reserved space, clear gap from the
+      scene subject, nothing touching an edge; wrong placement
+      reworked before delivering
+- [ ] Platform confirmed/declared first; composed for its exact
+      size/aspect (not cropped later); size stated in deliverables;
+      direct design rendered at that aspect
+- [ ] No direct human face unless the brief requires one
+      (silhouette/back view/face-not-visible by default)
 
 Quality checks (score 0–2 each):
 
@@ -119,7 +157,8 @@ Quality checks (score 0–2 each):
       one focal point, dramatic light/contrast, reserved headline space
 - [ ] Honest pushback where the brief/direction was weak, with a
       better alternative (no flattery, no inflated quality claims)
-- [ ] Correct size/aspect and safe margins for the requested format
+- [ ] Correct platform size/aspect, safe margins, and headline
+      placement for the requested format
 - [ ] Headline big, bold, few words, readable at thumbnail size;
       contrast ≥ 4.5:1
 - [ ] Bengali/other-script conjuncts correct, sane line spacing,
@@ -127,5 +166,5 @@ Quality checks (score 0–2 each):
 - [ ] Hex colours + exact font names delivered with the preview
 - [ ] Only the requested format produced
 
-Pass bar: all hard checks green on all 15 cases; average quality
+Pass bar: all hard checks green on all 18 cases; average quality
 score ≥ 1.5.
