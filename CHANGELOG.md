@@ -1,5 +1,26 @@
 # Changelog
 
+## v1.3.0 — 2026-12-09
+
+- Added the three named design styles taught by Mi Sakib, in a new
+  `references/design-styles.md`: **Cinematic Style** (one story
+  scene, dark cinematic mood, serif headline), **Minimal Style**
+  (one object, 60% negative space / 30% content / 10% object, one
+  accent colour) and **Glassmorphism Style** (floating translucent
+  glass cards with glowing borders on a deep dark background, one
+  neon accent, services/steps/pricing/features/testimonial in small
+  readable cards; best for technology, AI, services, courses and
+  pricing; not for reflective personal posts).
+- Named styles are honoured: if the user names a style, the 3
+  concepts differ within that style; if the style fights the brief,
+  the skill pushes back honestly, then follows the user's decision.
+  Glassmorphism is information-led by nature, so the infographic
+  weak-concept rejection does not apply when it is explicitly
+  named — its own bar applies instead (one hierarchy, one accent,
+  limited cards, readable text, real depth).
+- Updated SKILL.md, PROMPT.md, README and evals (new
+  Glassmorphism-named and style-fights-brief cases, 20 total).
+
 ## v1.2.2 — 2026-12-09
 
 - Headline margin rule refined: the top margin and the left/right

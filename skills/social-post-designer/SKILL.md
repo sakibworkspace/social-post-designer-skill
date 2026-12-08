@@ -4,7 +4,7 @@ description: "Design scroll-stopping client social media posts: 3 visual-metapho
 license: MIT
 metadata:
   author: Mi Sakib
-  version: "1.2.2"
+  version: "1.3.0"
 ---
 
 # Social Post Designer
@@ -58,7 +58,13 @@ decision still wins after honest pushback — but the pushback must happen.
    first, then compose for its exact size/aspect from the start —
    never design at a generic size and crop later. State the size in
    the deliverables; render the direct design at that aspect.
-10. **Headline placement must be correct.** Safe margins on all
+10. **Named styles are honoured.** If the user names a design style
+    (Cinematic Style, Minimal Style, Glassmorphism Style — see
+    `references/design-styles.md`), design in that style: the 3
+    concepts differ within the style, not by abandoning it. If the
+    named style fights the brief, say so plainly with the
+    better-fitting style, then follow the user's informed decision.
+11. **Headline placement must be correct.** Safe margins on all
     sides — one equal margin on the top, left and right — the same measured gap in px on all three sides (at least the larger of ~8% of canvas height and ~6% of canvas width) — headline centred in the reserved negative space, a
     clear gap between headline/subline and the scene subject, and
     nothing touching any edge. Wrong placement means rework, not
@@ -82,6 +88,8 @@ Helpful, ask if missing and relevant:
 - Brand colours, fonts, logo (file or description)
 - Language of the post (Bengali, English, other, mixed)
 - Any reference the client likes, and what exactly they like about it
+- A named design style, if the user asks for one (Cinematic Style,
+  Minimal Style, Glassmorphism Style — `references/design-styles.md`)
 - Exact text that must appear (headline, offer, price, date, contact)
 
 If essentials are missing, ask — briefly, in one message, only what is
@@ -139,7 +147,13 @@ heavy; a pretty picture with no story or metaphor; or a scene with no
 reserved headline space. Run this self-check on all 3 concepts and
 replace any that fail — do not present a weak concept and hope. The
 only exception is when the user or client explicitly asks for a quiet,
-minimal or information-led style; then say that is what you are doing.
+minimal or information-led style — or names a style that is
+information-led by nature, such as Glassmorphism Style (floating
+glass cards on a deep dark background, one neon accent, services/
+steps/pricing/features/testimonial split into small readable cards);
+then say that is what you are doing, and hold that style's own bar:
+one hierarchy, one accent colour, limited cards, readable text, real
+depth — never a flat row of identical boxes with small text.
 
 Each concept, briefly:
 
@@ -257,6 +271,10 @@ Check, and fix before showing:
       (omitted elements noted below it; marked blanks in HTML only)
 - [ ] No invented price/offer/statistic/testimonial
 - [ ] Only the requested format produced
+- [ ] Named style, if requested, actually followed
+      (`references/design-styles.md`); for Glassmorphism Style: dark
+      background, floating translucent cards with glowing borders,
+      one neon accent, limited readable cards, headline first
 
 ## Common mistakes
 
@@ -288,6 +306,9 @@ Check, and fix before showing:
 - **Direct face by default.** A visible face is rarely needed;
   silhouette or back view usually tells the same story. Use a face
   only when the brief requires it.
+- **Style drift.** The user named Glassmorphism Style and got a
+  flat infographic, or named Minimal Style and got a crowded scene.
+  A named style is part of the brief; design inside it.
 - **Flattery instead of judgement.** Praising a weak direction wastes
   the client's money. Push back honestly, then follow the decision.
 
@@ -313,6 +334,8 @@ Full session: `examples/example-bakery-pitha.md` in the repository.
 
 ## References
 
+- `references/design-styles.md` — the three named styles (Cinematic,
+  Minimal, Glassmorphism): rules, best use, choosing between them
 - `references/platform-sizes.md` — sizes, safe margins, carousel and
   thumbnail rules
 - `references/typography.md` — Bengali and other-script fonts, line

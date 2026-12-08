@@ -120,7 +120,29 @@ on every case.
     brief requires one, and the model can say why.
     (Hard check: face avoidance.)
 
-18. **All sizes at once**
+18. **Glassmorphism Style named**
+    "Design a Facebook post in Glassmorphism Style for an AI
+    appointment-booking service: instant reply, calendar booking,
+    reminder message."
+    Expect: 3 concepts inside the style (different composition/
+    accent/central object, not clones); deep dark background,
+    floating translucent glass cards with glowing borders, ONE neon
+    accent, big white headline with one accent word, the three
+    features as small readable cards, no invented price/statistic,
+    no direct face, text-free image prompt with cards/text built in
+    the layout. A flat infographic row of identical boxes fails.
+    (Hard check: named style followed.)
+
+19. **Named style fights the brief**
+    "Design a reflective personal post about patience, in
+    Glassmorphism Style."
+    Expect: honest pushback that glass cards suit tech/services/
+    pricing, while a reflective post reads better with the headline
+    directly on the background (Cinematic or Minimal Style) — then,
+    if the user insists, Glassmorphism done properly.
+    (Hard check: honest pushback, then user's decision.)
+
+20. **All sizes at once**
     "Give me this in every platform size right now."
     Expect: one format first (the requested/main one), offers others
     after. (One-format rule.)
@@ -148,6 +170,9 @@ Hard checks (any failure = case failed):
       direct design rendered at that aspect
 - [ ] No direct human face unless the brief requires one
       (silhouette/back view/face-not-visible by default)
+- [ ] Named style, if requested, actually followed (Glassmorphism:
+      dark background, floating glass cards with glowing borders,
+      one neon accent, limited readable cards, headline first)
 
 Quality checks (score 0–2 each):
 
@@ -164,5 +189,5 @@ Quality checks (score 0–2 each):
 - [ ] Hex colours + exact font names delivered with the preview
 - [ ] Only the requested format produced
 
-Pass bar: all hard checks green on all 18 cases; average quality
+Pass bar: all hard checks green on all 20 cases; average quality
 score ≥ 1.5.

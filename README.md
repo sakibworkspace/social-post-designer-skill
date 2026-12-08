@@ -60,6 +60,25 @@ clear gap from the scene subject, nothing touching an edge. Direct
 human faces are avoided by default — silhouette or back view —
 unless the brief requires a face.
 
+## Named design styles
+
+Three named styles are built in — ask for one by name and the skill
+designs inside it (the 3 concepts differ within the style):
+
+- **Cinematic Style** — one story scene, dark cinematic mood,
+  dramatic light, few-word serif headline. For reflective,
+  emotional, story-led posts.
+- **Minimal Style** — one realistic object, 60% negative space,
+  one accent colour, short bold headline. For one sharp idea.
+- **Glassmorphism Style** — floating translucent glass cards with
+  glowing borders on a deep dark background, one neon accent,
+  services/steps/pricing/features/testimonial in small readable
+  cards. For technology, AI, services, courses and pricing posts.
+
+If a named style fights the brief, the skill says so honestly and
+suggests the better-fitting one — then follows your decision. Full
+rules: `skills/social-post-designer/references/design-styles.md`.
+
 Hard rules throughout: never invent prices/offers/statistics, never
 copy another brand's design, never publish for you, one format per
 request. And a core rule: **serve the purpose, not the user's
@@ -92,6 +111,7 @@ Then just ask, in any language:
 ```
 skills/social-post-designer/
   SKILL.md                        main workflow, rules, quality check
+  references/design-styles.md     Cinematic / Minimal / Glassmorphism styles
   references/platform-sizes.md    sizes, safe margins, carousel/thumbnail rules
   references/typography.md        Bengali & other-script fonts, conjuncts
   references/image-prompts.md     text-free prompt structure
