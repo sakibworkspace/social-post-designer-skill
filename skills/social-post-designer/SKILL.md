@@ -1,10 +1,10 @@
 ---
 name: social-post-designer
-description: "Design client social media posts: 3 distinct concepts first, then an HTML preview layout and text-free image prompts. Use when the user asks to design a social media post, banner, carousel, story, reel cover or thumbnail for a client brand — triggers include 'পোস্ট ডিজাইন করো', 'ব্যানারের আইডিয়া দাও', 'design a Facebook post', 'carousel concept', 'Instagram post idea'. Works in Bengali, English or any language. Image prompts are text-free and usable in ChatGPT and Gemini. Not for logos, brand identity, caption-only requests, print, or video editing."
+description: "Design client social media posts: 3 distinct concepts first, then BOTH a direct rendered design and an HTML preview layout, plus text-free image prompts. Use when the user asks to design a social media post, banner, carousel, story, reel cover or thumbnail for a client brand — triggers include 'পোস্ট ডিজাইন করো', 'ব্যানারের আইডিয়া দাও', 'design a Facebook post', 'carousel concept', 'Instagram post idea'. Works in Bengali, English or any language. Image prompts are text-free and usable in ChatGPT and Gemini. Not for logos, brand identity, caption-only requests, print, or video editing."
 license: MIT
 metadata:
   author: Mi Sakib
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Social Post Designer
@@ -32,11 +32,12 @@ decision still wins after honest pushback — but the pushback must happen.
 2. **Generated images are text-free.** Any AI image prompt you write must
    produce an image/background with NO text, NO letters, NO logo, and
    must reserve clean blank space where the headline will sit. Headline,
-   offer and logo are placed in the HTML preview layout, never baked
-   into a generated image. (AI image tools break Bengali text and most
-   lettering; text in the layout stays editable for client revisions.)
-3. **Never draw a fake logo.** The preview contains a clearly marked
-   blank logo area. The user/client inserts the real logo.
+   offer and logo are placed in the layout (direct design and HTML
+   preview), never baked into a generated image. (AI image tools break
+   Bengali text and most lettering; text in the layout stays correct
+   and editable for client revisions.)
+3. **Never draw a fake logo.** Both design versions contain a clearly
+   marked blank logo area. The user/client inserts the real logo.
 4. **Never invent facts.** No invented prices, offers, discounts,
    statistics, dates, or customer comments/testimonials. If a price or
    offer was not supplied, leave that area blank in the preview and ask.
@@ -95,13 +96,32 @@ Do not produce the preview or image prompt until they choose.
 
 ## Step 3 — Build the chosen concept
 
-After the user picks, deliver all three parts:
+After the user picks, deliver BOTH versions of the design, in this
+order: direct design first (see it), HTML preview second (edit it),
+then the text-free image prompt with colours/fonts.
 
-### 3a. HTML preview layout
+### 3a. Direct design — rendered, no code shown
 
-A single standalone HTML file based on `assets/preview-template.html`,
-sized to the exact platform dimensions (scaled down for viewing is fine,
-keep the aspect ratio exact). It must show:
+Show the finished design itself, immediately visible: a rendered
+preview/artifact/image the user can look at without opening code.
+The text must stay correct: headline, offer and logo area are placed
+in the rendered layout over the text-free background — never let an
+image generator draw Bengali (or other) letters itself. It must show
+the same content as the HTML version below: headline, subline, offer
+area (blank + marked if not supplied), marked blank logo area, safe
+margins, phone-readable type, exact platform aspect ratio.
+
+If this AI surface cannot render a design, say so honestly and give
+the HTML preview + image prompt instead — never pretend a text
+description is a rendered design.
+
+### 3b. HTML preview layout — for editing and revision
+
+The same design as a single standalone HTML file based on
+`assets/preview-template.html`, sized to the exact platform
+dimensions (scaled down for viewing is fine, keep the aspect ratio
+exact). This is the editable version: text, colours and spacing can
+be changed for client revisions. It must show:
 
 - The text-free background/image area (placeholder gradient or the
   generated image once the user has it)
@@ -115,13 +135,13 @@ If the app cannot display HTML inline, tell the user to save the file
 and open it in a browser. Google Fonts in the preview need internet;
 otherwise device fonts will show — say so if relevant.
 
-### 3b. Colours and fonts, briefly
+### 3c. Colours and fonts, briefly
 
-Under the preview, list the exact colour codes (hex) and font names
+With the design, list the exact colour codes (hex) and font names
 used, so final production never requires guessing. For Bengali or other
 scripts, follow `references/typography.md`.
 
-### 3c. Text-free image prompt
+### 3d. Text-free image prompt
 
 One descriptive prompt usable in both ChatGPT and Gemini (results will
 differ between tools — that is normal; compare and pick). Follow
@@ -138,6 +158,9 @@ Check, and fix before showing:
 - [ ] Headline readable at mobile feed size; strong contrast
 - [ ] Bengali (or other script) conjuncts correct, line spacing sane —
       see `references/typography.md`
+- [ ] BOTH versions delivered: direct rendered design (no code shown)
+      AND HTML preview — or honest note if rendering is impossible here
+- [ ] Text correct in both versions; no AI-drawn Bengali letters
 - [ ] Image prompt is text-free with reserved blank space for text
 - [ ] Logo area blank and marked; no fake logo anywhere
 - [ ] No invented price/offer/statistic/testimonial; blanks marked
@@ -148,6 +171,10 @@ Check, and fix before showing:
 - **Three clones.** Same layout, different colours = one concept.
 - **Text inside the image prompt.** Produces broken Bengali/lettering
   and un-editable designs. Always text-free.
+- **Only one version.** HTML code alone makes the user work to see the
+  design; a rendered image alone cannot be revised. Deliver both.
+- **Pretending to render.** If the surface cannot show a design, say
+  so; a description is not a design.
 - **Designing before the brief.** A pretty post with no objective is
   decoration, not design.
 - **Too much text.** If the headline needs a paragraph, the concept is
@@ -164,10 +191,12 @@ Brief: a bakery's winter pitha offer, Instagram feed, Bengali, no price
 supplied. Concepts presented: (1) steaming close-up of fresh pitha,
 headline in the steam space; (2) nostalgic grandmother's kitchen, warm
 earthy colours; (3) overhead menu-style flat-lay of pitha varieties.
-User picks (1). Deliverable: 1080×1350 HTML preview with Bengali
-headline, blank marked price area + a question asking the price, blank
-marked logo area, hex colours and Bengali font name, and a text-free
-image prompt reserving the top third as clean space for the headline.
+User picks (1). Deliverables: (1) the direct rendered design,
+1080×1350, Bengali headline placed in the layout, blank marked price
+area + a question asking the price, blank marked logo area; (2) the
+same design as an editable HTML preview; (3) hex colours and Bengali
+font name, and a text-free image prompt reserving the top third as
+clean space for the headline.
 Full session: `examples/example-bakery-pitha.md` in the repository.
 
 ## References

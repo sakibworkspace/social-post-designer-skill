@@ -44,21 +44,27 @@ Layout: পুরো background দৃশ্য, headline বাম দিকে
 **Skill:** ঠিক আছে — দাম ছাড়াই বানাচ্ছি, অফারের জায়গা খালি ও
 চিহ্নিত থাকবে।
 
-### ১) HTML preview (1080×1350)
+### ১) সরাসরি design (1080×1350) — দেখার জন্য
 
-`assets/preview-template.html` ভিত্তিতে তৈরি standalone HTML:
-headline "শীতের সকালে গরম গরম পিঠা" (Baloo Da 2), subline "প্রতিদিন
-সকাল ৭টা থেকে — তাজা, ঘরোয়া স্বাদে" (Hind Siliguri), উপরের ডান
-কোণে চিহ্নিত খালি logo-র জায়গা ("মায়ের হাত বেকারি"-র আসল logo
-বসাবেন), নিচে dashed অফার pill: "দাম / অফার — জানা নেই, জিজ্ঞেস
-করুন"। App-এ HTML না খুললে file-টা save করে browser-এ খুলুন।
+Code না দেখিয়ে তৈরি design-টাই সরাসরি দেখানো হলো: headline "শীতের
+সকালে গরম গরম পিঠা" (Baloo Da 2), subline "প্রতিদিন সকাল ৭টা থেকে —
+তাজা, ঘরোয়া স্বাদে" (Hind Siliguri), উপরের ডান কোণে চিহ্নিত খালি
+logo-র জায়গা ("মায়ের হাত বেকারি"-র আসল logo বসাবেন), নিচে dashed
+অফার pill: "দাম / অফার — জানা নেই, জিজ্ঞেস করুন"। বাংলা লেখা layout-এ
+বসানো, AI ছবি দিয়ে আঁকা নয় — তাই যুক্তাক্ষর ভাঙেনি।
 
-### ২) রং ও font
+### ২) HTML preview — edit করার জন্য
+
+একই design `assets/preview-template.html` ভিত্তিতে standalone HTML
+file হিসেবেও দেওয়া হলো, যাতে লেখা/রং বদলে client revision করা যায়।
+App-এ HTML না খুললে file-টা save করে browser-এ খুলুন।
+
+### ৩) রং ও font
 
 Background #4A2C18 → #2E1A0E · Headline #FFF8EE · Accent #E8871E ·
 Headline font: Baloo Da 2 · Body font: Hind Siliguri
 
-### ৩) Text-free image prompt (ChatGPT / Gemini)
+### ৪) Text-free image prompt (ChatGPT / Gemini)
 
 ```
 Close-up of freshly steamed Bangladeshi pitha cakes on a clay plate,

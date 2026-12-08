@@ -1,7 +1,7 @@
 # Platform sizes and layout rules
 
 Produce **only the platform/format requested**. Sizes are pixels.
-Keep the aspect ratio exact in the HTML preview even when scaled down
+Keep the aspect ratio exact in both versions (direct design and HTML preview) even when scaled down
 for viewing.
 
 | Platform / format | Size (px) | Aspect | Notes |

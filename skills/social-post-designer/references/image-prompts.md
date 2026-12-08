@@ -3,7 +3,7 @@
 One descriptive prompt, usable in both ChatGPT and Gemini. Results will
 not be identical between tools — generate in both if possible, compare,
 keep the better one. The image is a **background/visual only**: all text
-and the logo are placed later in the HTML preview layout.
+and the logo are placed later in the layout (direct design and HTML preview).
 
 ## Non-negotiable prompt elements
 

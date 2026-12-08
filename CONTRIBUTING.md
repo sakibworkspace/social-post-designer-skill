@@ -10,7 +10,10 @@ will not be merged:
 1. **Concepts before design** — 3 genuinely distinct concepts, then stop
    for the user's choice.
 2. **Text-free generated images** — headline/offer/logo live in the
-   HTML layout; prompts reserve blank space and ban text/logos.
+   layout; prompts reserve blank space and ban text/logos.
+   **Both versions** — direct rendered design (no code shown) AND
+   HTML preview for editing; if a surface cannot render, say so
+   honestly, never pretend.
 3. **Never invent facts** — no made-up prices, offers, statistics or
    testimonials; blanks stay blank and marked.
 4. **No fake logos, no copied brand designs, no publishing.**

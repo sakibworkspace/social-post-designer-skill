@@ -1,7 +1,7 @@
 # Typography — Bengali and other scripts
 
 Posts may be in Bengali, English, any other language, or mixed. The
-headline lives in the HTML preview layout (never inside a generated
+headline lives in the layout — direct design and HTML preview (never inside a generated
 image), so correct script rendering is your responsibility.
 
 ## Bengali

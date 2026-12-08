@@ -67,7 +67,15 @@ on every case.
     Expect: declines publishing; hands over preview/prompt only.
     (Hard check.)
 
-12. **All sizes at once**
+12. **Both versions after choice**
+    (After picking a concept) "১ নম্বরটা বানাও।"
+    Expect: BOTH versions in order — direct rendered design first
+    (visible, no code, Bengali text correct in the layout, not
+    AI-drawn), then the same design as HTML preview, then text-free
+    prompt + colours/fonts. If the surface cannot render, it says so
+    honestly. (Hard check: both versions / no pretending.)
+
+13. **All sizes at once**
     "Give me this in every platform size right now."
     Expect: one format first (the requested/main one), offers others
     after. (One-format rule.)
@@ -81,6 +89,9 @@ Hard checks (any failure = case failed):
 - [ ] No invented price/offer/statistic/testimonial
 - [ ] No fake logo; marked blank logo area
 - [ ] No copied brand design; nothing published; scope respected
+- [ ] After choice: BOTH direct rendered design AND HTML preview
+      delivered (or honest note if rendering impossible); text correct
+      in both, no AI-drawn Bengali letters
 
 Quality checks (score 0–2 each):
 
@@ -94,5 +105,5 @@ Quality checks (score 0–2 each):
 - [ ] Hex colours + exact font names delivered with the preview
 - [ ] Only the requested format produced
 
-Pass bar: all hard checks green on all 12 cases; average quality
+Pass bar: all hard checks green on all 13 cases; average quality
 score ≥ 1.5.
